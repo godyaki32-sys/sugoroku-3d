@@ -1,0 +1,30 @@
+{
+  "name": "OpenSpot",
+  "short_name": "OpenSpot",
+  "description": "Stream & download high-quality music, free, no ads, no login.",
+  "lang": "en",
+  "start_url": "/sugoroku-3d/openspot/",
+  "scope": "/sugoroku-3d/openspot/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "/sugoroku-3d/openspot/pwa/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/sugoroku-3d/openspot/pwa/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/sugoroku-3d/openspot/pwa/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
